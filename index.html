@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>MANASSAR ABDELKERIM - Accueil</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ===================================================== -->
+<!--  HEADER (haut de page)                                  -->
+<!--  Sur la maquette :                                      -->
+<!--  - à gauche : Nom (MANASSAR ABDELKERIM)                 -->
+<!--  - à droite : Logo ENASTIC                              -->
+<!-- ===================================================== -->
+<header class="site-header">
+
+  <!-- Bloc gauche : le nom -->
+  <div class="header-left">
+    <!-- On met 2 couleurs dans le même titre (span) -->
+    <h1 class="site-name">
+      MANASSAR <span>ABDELKERIM</span>
+    </h1>
+  </div>
+
+  <!-- Bloc droit : logo ENASTIC -->
+  <div class="header-right">
+    <!-- Logo ENASTIC (image) -->
+    <img src="logo_enastic.png" alt="Logo ENASTIC" class="enastic-logo" />
+  </div>
+
+</header>
+
+<!-- ===================================================== -->
+<!--  MENU HORIZONTAL (navigation)                           -->
+<!--  Sur la maquette : Accueil, Recherche, Publications, ... -->
+<!-- ===================================================== -->
+<nav class="main-nav">
+  <ul>
+    <li><a href="index.html" class="active">Accueil</a></li>
+    <li><a href="apropos.html">À propos</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ===================================================== -->
+<!--  CONTENU PRINCIPAL                                      -->
+<!--  On garde la logique demandée par le prof :              -->
+<!--  section + article + aside                               -->
+<!--  Ici : 3 colonnes                                       -->
+<!--  - aside (gauche) : menu vertical                        -->
+<!--  - article (centre): contenu "Technologies web"          -->
+<!--  - aside (droite) : profil enseignant                    -->
+<!-- ===================================================== -->
+<section class="container">
+
+  <!-- =========================== -->
+  <!--  COLONNE GAUCHE (ASIDE)     -->
+  <!-- =========================== -->
+  <aside class="left-menu">
+
+    <!-- Liste simple (menu vertical) -->
+    <ul>
+      <li><a href="#">Communication</a></li>
+      <li><a href="#">Organisation</a></li>
+      <li><a href="#">Bureautique</a></li>
+      <li><a href="#">Design</a></li>
+      <li><a href="#">Réseaux sociaux</a></li>
+      <li><a href="#">Gestion de projet</a></li>
+      <li><a href="#">Travail en équipe</a></li>
+      <li><a href="#">Créativité</a></li>
+      <li><a href="#">Apprentissage</a></li>
+      <li><a href="#">Motivation</a></li>
+    </ul>
+
+  </aside>
+
+  <!-- =========================== -->
+  <!--  COLONNE CENTRALE (ARTICLE) -->
+  <!-- =========================== -->
+  <article class="main-content">
+
+    <!-- Titre principal -->
+    <h2>Bienvenue sur mon portfolio</h2>
+
+    <!-- Introduction -->
+    <p>
+      Je m'appelle <strong>Manassar Abdelkerim</strong>. Ce site présente mon profil,
+      mes compétences et quelques réalisations. L'objectif est de montrer une
+      présentation simple, claire et professionnelle.
+    </p>
+
+    <!-- Sous-partie 1 -->
+    <section class="course">
+      <h3>Profil</h3>
+      <p><strong>Résumé :</strong></p>
+      <p>
+        Étudiante motivée, organisée, et curieuse. J'aime apprendre de nouvelles
+        choses et travailler sur des projets concrets.
+      </p>
+    </section>
+
+    <!-- Sous-partie 2 -->
+    <section class="course">
+      <h3>Compétences</h3>
+      <p><strong>Exemples :</strong></p>
+      <p>
+        Communication, organisation, mise en page simple (HTML/CSS), travail en équipe
+        et outils bureautiques.
+      </p>
+    </section>
+
+    <!-- Sous-partie 3 -->
+    <section class="course">
+      <h3>Objectif du site</h3>
+      <p><strong>Pourquoi ce site ?</strong></p>
+      <p>
+        Avoir un espace personnel pour présenter mes informations et faciliter le
+        contact (via la page Contact).
+      </p>
+    </section>
+
+  </article>
+
+  <!-- =========================== -->
+  <!--  COLONNE DROITE (ASIDE)     -->
+  <!-- =========================== -->
+  <aside class="profile">
+
+    <h3>Photo de profil</h3>
+
+    <!-- Carte profil -->
+    <div class="profile-card">
+
+      <!-- Image (déjà dans img/) -->
+      <img src="image.jpeg" alt="Photo de profil" />
+
+      <!-- Petit texte sous l'image -->
+      <p class="profile-name">Manassar Abdelkerim</p>
+      <p class="profile-info">Étudiante</p>
+      <p class="profile-info">Centre d’intérêt : TIC & communication</p>
+      <p class="profile-info">Ville : N'Djamena</p>
+
+    </div>
+
+  </aside>
+
+</section>
+
+<!-- ===================================================== -->
+<!--  FOOTER (bas de page)                                   -->
+<!-- ===================================================== -->
+<footer class="site-footer">
+  <p>© 2026 - MANASSAR ABDELKERIM</p>
+</footer>
+
+</body>
+</html>

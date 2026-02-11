@@ -1,0 +1,433 @@
+/* ========================================================= */
+/*  RESET (pour commencer proprement)                         */
+/* ========================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========================================================= */
+/*  COULEURS (variables simples)                              */
+/*  Objectif : changer l'interface facilement                 */
+/* ========================================================= */
+:root {
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+
+  /* couleur principale (violet/bleu) */
+  --primary: #4f46e5;
+
+  /* couleur secondaire (rose) */
+  --accent: #ec4899;
+
+  /* bordure + ombre */
+  --border: #e5e7eb;
+  --shadow: 0 8px 18px rgba(15, 23, 42, 0.08);
+}
+
+/* ========================================================= */
+/*  STYLE GLOBAL (body)                                       */
+/* ========================================================= */
+body {
+  /* police simple */
+  font-family: Arial, Helvetica, sans-serif;
+
+  /* confort de lecture */
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+
+  /* fond clair (comme la maquette) */
+  background: var(--bg);
+
+  /* couleur du texte */
+  color: var(--text);
+}
+
+/* ========================================================= */
+/*  HEADER (nom à gauche, ENASTIC à droite)                   */
+/* ========================================================= */
+.site-header {
+  /* sur la maquette tout est sur une ligne */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  /* largeur max + centrage */
+  /* On remplit presque tout l'écran */
+  width: 98%;
+
+  /* On augmente la largeur max pour les grands écrans */
+  max-width: 1400px;
+  margin: 0 auto;
+
+  /* espace haut/bas */
+  padding: 18px 18px;
+
+  /* style "carte" moderne */
+  background: linear-gradient(135deg, #ffffff, #fbfbff);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+
+  /* séparation avec le fond */
+  margin: 18px auto 10px;
+}
+
+/* Nom (Abdel f. ATIM) */
+.site-name {
+  /* gros titre */
+  font-size: 38px;
+  font-weight: bold;
+
+  /* couleur proche de la maquette */
+  color: var(--primary);
+
+  /* légère amélioration visuelle */
+  letter-spacing: 0.3px;
+}
+
+/* "ATIM" en rouge */
+.site-name span {
+  color: var(--accent);
+}
+
+/* Logo ENASTIC (image) */
+.enastic-logo {
+  /* on fixe une hauteur pour que le header reste propre */
+  height: 70px;
+
+  /* on garde les proportions */
+  width: auto;
+
+  /* limite de largeur si le logo est très large */
+  max-width: 220px;
+
+  /* évite un petit espace en dessous de l'image */
+  display: block;
+}
+
+/* ========================================================= */
+/*  NAVIGATION (menu horizontal)                              */
+/* ========================================================= */
+.main-nav {
+  /* largeur max + centrage */
+  /* même largeur que le header */
+  width: 98%;
+  max-width: 1400px;
+  margin: 0 auto;
+
+  /* bloc "barre" */
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.main-nav ul {
+  /* enlever les puces */
+  list-style: none;
+
+  /* mettre en ligne */
+  display: flex;
+  gap: 12px;
+
+  /* si l'écran est petit, les liens passent à la ligne */
+  flex-wrap: wrap;
+
+  /* espace */
+  padding: 10px 12px;
+}
+
+.main-nav a {
+  /* liens propres */
+  text-decoration: none;
+  color: var(--text);
+  font-weight: bold;
+
+  /* petit style "bouton" */
+  padding: 8px 12px;
+  border-radius: 999px;
+
+  /* transition douce */
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.main-nav a:hover {
+  background: rgba(79, 70, 229, 0.08);
+}
+
+.main-nav a.active {
+  /* petit effet pour montrer la page active */
+  background: rgba(236, 72, 153, 0.12);
+  color: var(--accent);
+}
+
+/* ========================================================= */
+/*  CONTENU PRINCIPAL (3 colonnes)                            */
+/* ========================================================= */
+.container {
+  /* largeur max + centrage */
+  /* même largeur que le header */
+  width: 98%;
+  max-width: 1400px;
+  margin: 18px auto 25px;
+
+  /* 3 colonnes */
+  display: flex;
+  gap: 20px;
+
+  /* petit "responsive" : si écran petit, ça passe en plusieurs lignes */
+  flex-wrap: wrap;
+}
+
+/* ========================================================= */
+/*  ASIDE GAUCHE (menu vertical)                              */
+/* ========================================================= */
+.left-menu {
+  flex: 1;
+
+  /* encadré (comme la maquette) */
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+
+  /* petite ombre pour être plus "beau" */
+  box-shadow: var(--shadow);
+
+  /* pour que le menu ne devienne pas trop étroit */
+  min-width: 220px;
+
+  /* pour un rendu plus "pro" */
+  overflow: hidden;
+
+  /* petite animation au survol */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.left-menu ul {
+  list-style: none;
+}
+
+.left-menu li a {
+  /* lien en bloc pour cliquer facilement */
+  display: block;
+  padding: 10px 12px;
+
+  /* style */
+  text-decoration: none;
+  color: var(--text);
+  font-weight: bold;
+
+  /* trait entre les éléments */
+  border-bottom: 1px solid var(--border);
+
+  /* transition douce */
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.left-menu li:last-child a {
+  border-bottom: none;
+}
+
+.left-menu li a:hover {
+  background: rgba(79, 70, 229, 0.06);
+  color: var(--primary);
+}
+
+/* Lien actif du menu vertical (utile sur les autres pages) */
+.left-menu li a.active {
+  background: rgba(236, 72, 153, 0.10);
+  color: var(--accent);
+}
+
+/* ========================================================= */
+/*  ARTICLE CENTRAL (texte des cours)                         */
+/* ========================================================= */
+.main-content {
+  flex: 3;
+
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 18px 18px;
+
+  /* largeur minimale (sinon sur petit écran ça devient trop serré) */
+  min-width: 280px;
+
+  /* petite animation au survol */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.left-menu:hover,
+.main-content:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.10);
+}
+
+.main-content h2 {
+  font-size: 26px;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.main-content h2,
+.profile h3 {
+  letter-spacing: 0.2px;
+}
+
+.main-content p {
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+  text-align: justify;
+}
+
+/* Bloc cours (Cours 1, Cours 2, ...) */
+.course {
+  margin-top: 14px;
+
+  /* style de bloc (plus visible) */
+  padding: 12px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.course h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  color: var(--primary);
+}
+
+.course:hover {
+  /* petit effet au survol */
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.06);
+}
+
+/* ========================================================= */
+/*  FORMULAIRE SIMPLE (page contact)                          */
+/* ========================================================= */
+.simple-form {
+  /* empiler les éléments (label + input + textarea) */
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.simple-form label {
+  /* label discret */
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.simple-form input,
+.simple-form textarea {
+  /* champs propres */
+  border: 1px solid var(--border);
+  padding: 8px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.simple-form input:focus,
+.simple-form textarea:focus {
+  outline: none;
+  border-color: rgba(79, 70, 229, 0.55);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+.simple-form textarea {
+  /* hauteur du message */
+  min-height: 110px;
+  resize: vertical;
+}
+
+.simple-form button {
+  /* bouton simple et joli */
+  width: 140px;
+  margin-top: 6px;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.simple-form button:hover {
+  background: var(--accent);
+}
+
+/* ========================================================= */
+/*  ASIDE DROIT (profil enseignant)                           */
+/* ========================================================= */
+.profile {
+  flex: 1.2;
+
+  /* même logique que le menu : pas trop étroit */
+  min-width: 240px;
+}
+
+.profile h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: var(--text);
+}
+
+.profile-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 10px;
+  text-align: center;
+
+  /* petite animation au survol */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.10);
+}
+
+.profile-card img {
+  width: 100%;
+
+  /* rendu plus net (photo de profil) */
+  height: 220px;
+  object-fit: cover;
+
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.profile-name {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.profile-info {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+/* ========================================================= */
+/*  FOOTER                                                    */
+/* ========================================================= */
+.site-footer {
+  /* simple bande en bas */
+  border-top: 1px solid var(--border);
+  padding: 16px 0;
+  text-align: center;
+  color: var(--muted);
+  background: var(--card);
+  box-shadow: var(--shadow);
+}

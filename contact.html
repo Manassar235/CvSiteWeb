@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>MANASSAR ABDELKERIM - Contact</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ===================================================== -->
+<!--  HEADER (identique à la page d'accueil)                 -->
+<!-- ===================================================== -->
+<header class="site-header">
+  <div class="header-left">
+    <h1 class="site-name">
+      MANASSAR <span>ABDELKERIM</span>
+    </h1>
+  </div>
+
+  <div class="header-right">
+    <img src="logo_enastic.png" alt="Logo ENASTIC" class="enastic-logo" />
+  </div>
+</header>
+
+<!-- ===================================================== -->
+<!--  NAV                                                     -->
+<!-- ===================================================== -->
+<nav class="main-nav">
+  <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="apropos.html">À propos</a></li>
+    <li><a href="portfolio.html">Portfolio</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ===================================================== -->
+<!--  CONTENU (section / article / aside)                    -->
+<!-- ===================================================== -->
+<section class="container">
+
+  <!-- Aside gauche : menu vertical -->
+  <aside class="left-menu">
+    <ul>
+      <li><a href="#">Téléphone</a></li>
+      <li><a href="#">Email</a></li>
+      <li><a href="#">Adresse</a></li>
+    </ul>
+  </aside>
+
+  <!-- Article central : formulaire -->
+  <article class="main-content">
+    <h2>Contact</h2>
+
+    <!--
+      Formulaire simple.
+      action="#" car on ne traite pas l'envoi côté serveur.
+    -->
+    <form action="#" method="post" class="simple-form">
+
+      <!-- Nom -->
+      <label for="nom">Nom</label>
+      <input id="nom" type="text" name="nom" placeholder="Votre nom" />
+
+      <!-- Email -->
+      <label for="email">Email</label>
+      <input id="email" type="email" name="email" placeholder="Votre email" />
+
+      <!-- Message -->
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Votre message"></textarea>
+
+      <!-- Bouton -->
+      <button type="submit">Envoyer</button>
+    </form>
+  </article>
+
+  <!-- Aside droit : infos de contact (sans photo) -->
+  <aside class="profile">
+    <h3>Coordonnées</h3>
+    <div class="profile-card">
+      <p class="profile-info"><strong>Téléphone :</strong> +235 66 12 34 56</p>
+      <p class="profile-info"><strong>Email :</strong> manassar.abdelkerim@mail.com</p>
+      <p class="profile-info"><strong>Ville :</strong> N'Djamena</p>
+    </div>
+  </aside>
+
+</section>
+
+<!-- ===================================================== -->
+<!--  FOOTER                                                 -->
+<!-- ===================================================== -->
+<footer class="site-footer">
+  <p>© 2026 - MANASSAR ABDELKERIM</p>
+</footer>
+
+</body>
+</html>
